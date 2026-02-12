@@ -1,0 +1,20 @@
+# Terraform State (HAS PASSWORDS!)
+*.tfstate
+*.tfstate.backup
+
+# SSH Keys (HAS ACCESS!)
+*.pem
+*.pub
+my-key
+my-key.pub
+id_rsa
+id_rsa.pub
+
+# Terraform Plugins
+.terraform/
+.terraform.lock.hcl
+
+# OS / Editor junk
+.DS_Store
+.vscode/
+.idea/
